@@ -36,7 +36,7 @@ _Local clone? See [Quick start](#quick-start) below. cenius.ai is the zero-setup
 
 ## Architecture
 
-Everything runs out of the box: a Vite codebase (91 files). The setup script (`install.sh`) installs runtime dependencies and loads a starter dataset so the app is immediately usable. Top-level layout: `backend/`, `frontend/`. Full setup details: [`INSTALL.md`](INSTALL.md).
+Everything runs out of the box: a Vite codebase (79 files). The setup script (`install.sh`) installs runtime dependencies and loads a starter dataset so the app is immediately usable. Top-level layout: `backend/`, `frontend/`. Full setup details: [`INSTALL.md`](INSTALL.md).
 
 ## Quick start
 
